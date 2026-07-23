@@ -9,3 +9,6 @@ LOBBY:
 GENSHINOPOLY BOARD:
 <img width="1918" height="976" alt="image" src="https://github.com/user-attachments/assets/a21986ab-6953-4c07-bed6-73c32f21b1b7" />
 
+MANUAL: [genshinopoly .pdf](https://github.com/user-attachments/files/30294272/genshinopoly.pdf)
+
+Playable link: https://genshinopoly.web.app/
